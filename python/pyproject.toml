@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aaa-history-import"
+version = "1.0.0"
+description = "Typed adapter helpers for the AAA History Import Extension"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/MindCastlePlayground/aaa-history-import"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aaa_history_import"]
